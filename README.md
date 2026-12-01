@@ -33,6 +33,7 @@ Contributors (oldest contributions first):
 - Thomas Mueller (@deepdiver1975)
 - Andre Duffeck (@aduffeck)
 - Rasmus Welander (@rawe0)
+- Gianmaria Del Monte (@gmgigi96)
 
 Initial revision: December 2016 <br/>
 First production version for CERNBox: September 2017 (presented at [oCCon17](https://occon17.owncloud.org) - [slides](https://www.slideshare.net/giuseppelopresti/collaborative-editing-and-more-in-cernbox))<br/>
